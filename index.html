@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#183b2b">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Ye Olde English">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="stylesheet" href="style.css">
+  <title>Ye Olde English Academy</title>
+</head>
+<body>
+  <header class="top">
+    <div class="crest">⚔️</div>
+    <div><p class="eyebrow">THE ROYAL LANGUAGE SCHOOL</p><h1>Ye Olde English Academy</h1></div>
+  </header>
+  <main>
+    <section class="hero card">
+      <div class="row between"><span class="pill">LEVEL 1 · BEGINNER</span><span id="streak">🔥 0-day streak</span></div>
+      <h2>Hail, good scholar!</h2>
+      <p>Learn the language of medieval England and Shakespeare, one lesson at a time.</p>
+      <div class="stats">
+        <div><strong id="xp">0</strong><small>XP earned</small></div>
+        <div><strong id="lessons">0</strong><small>Lessons passed</small></div>
+        <div><strong id="mastery">0%</strong><small>Course progress</small></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading"><div><p class="eyebrow">YOUR LEARNING PATH</p><h2>Choose a lesson</h2></div><span class="seal">✦</span></div>
+      <div id="lesson-list" class="lessons"></div>
+    </section>
+
+    <section id="lesson-screen" class="card lesson-screen hidden" aria-live="polite">
+      <div class="row between"><button class="text-button" id="back">← Course</button><span id="lesson-count" class="muted"></span></div>
+      <div class="progress"><div id="progress-fill"></div></div>
+      <p id="lesson-tag" class="eyebrow">LESSON</p>
+      <h2 id="question">Question</h2>
+      <p id="prompt" class="muted">Choose the best answer.</p>
+      <div id="answers" class="answers"></div>
+      <div id="feedback" class="feedback hidden"></div>
+      <button id="check" class="primary" disabled>Check answer</button>
+      <button id="next" class="primary hidden">Continue</button>
+    </section>
+
+    <section class="section tips card">
+      <p class="eyebrow">A WORD FROM THE SCRIBE</p>
+      <h2>Remember the four pronouns</h2>
+      <div class="word-grid">
+        <div><b>THOU</b><span>You (subject)</span><i>Thou art wise.</i></div>
+        <div><b>THEE</b><span>You (object)</span><i>I help thee.</i></div>
+        <div><b>THY</b><span>Your</span><i>Thy sword.</i></div>
+        <div><b>THINE</b><span>Yours</span><i>The victory is thine.</i></div>
+      </div>
+      <p class="note">A note on history: Shakespeare wrote Early Modern English, not medieval English. This course teaches both and points out the difference.</p>
+    </section>
+  </main>
+  <footer>Made for curious scholars · Verily, learning is a noble quest.</footer>
+  <script src="app.js"></script>
+</body>
+</html>
